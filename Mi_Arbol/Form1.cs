@@ -35,5 +35,11 @@ namespace Mi_Arbol
             tvArbol.Nodes.Add(nodoRaiz);
             tvArbol.ExpandAll();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            FrmArbol frmArbol = new FrmArbol();
+            frmArbol.Show();
+        }
     }
 }

@@ -30,6 +30,7 @@
         {
             this.btnCrear = new System.Windows.Forms.Button();
             this.tvArbol = new System.Windows.Forms.TreeView();
+            this.button1 = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnCrear
@@ -49,11 +50,22 @@
             this.tvArbol.Size = new System.Drawing.Size(385, 322);
             this.tvArbol.TabIndex = 1;
             // 
+            // button1
+            // 
+            this.button1.Location = new System.Drawing.Point(157, 50);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(106, 46);
+            this.button1.TabIndex = 2;
+            this.button1.Text = "Nuevo Arbol";
+            this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(461, 511);
+            this.Controls.Add(this.button1);
             this.Controls.Add(this.tvArbol);
             this.Controls.Add(this.btnCrear);
             this.Name = "Form1";
@@ -67,6 +79,7 @@
 
         private System.Windows.Forms.Button btnCrear;
         private System.Windows.Forms.TreeView tvArbol;
+        private System.Windows.Forms.Button button1;
     }
 }
 
